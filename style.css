@@ -1,0 +1,178 @@
+@import url(https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Inter", sans-serif;
+}
+.hero {
+    background-color: #0f1626;
+    min-height: 100vh;
+}
+.title {
+    text-align: center;
+    color: white;
+}
+.title h2 {
+    font-size: 2rem;
+    padding-top: 3rem;
+}
+.title p {
+    padding-top: 1rem;
+}
+.Section-container {
+    display: flex;
+    margin-top: 3rem;
+}
+.left , .right {
+    width: 50%;
+    padding: 0 5%;
+}
+/* left design */
+
+.left h2 {
+    color: white;
+    font-weight: bold;
+    font-size: 1.8rem;
+    padding-bottom: 2rem;
+}
+.left p {
+    text-align: justify;
+    color: lightblue;
+}
+.left ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    padding-top: 2rem;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+.left ul li {
+    background-color: #18203a;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 500px;
+}
+.hero ul li:hover {
+    /* background: lightgray; */
+    color: white;
+    transform: scale(1.05);
+    cursor: pointer;
+    background: lightgray;
+    color: black
+}
+/* right section */
+.right {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.right .top-area {
+    /* background: yellow; */
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1rem;
+}
+
+.progress-container {
+    background-color: #18203a;
+    height: 15px;
+    border-radius: 500px;
+    /* padding-top: 2rem; */
+    overflow: hidden;
+}
+
+.progress-container .progress {
+    width: 95%;
+    background: lightblue;
+    height: 100%;
+    border-radius: 500px;
+}
+.right .right-container:nth-child(1) .progress {
+    width: 95%;
+    animation: Myanime-one 3s  infinite 1s alternate ease;
+}
+.right .right-container:nth-child(2) .progress {
+    width: 90%;
+    animation: two-two 3s infinite 2s  alternate ease-in;
+}
+.right .right-container:nth-child(3) .progress {
+    width: 88%;
+    animation: three-three 3s  infinite 3s alternate ease-in-out;
+}
+.right .right-container:nth-child(4) .progress {
+    width: 82%;
+    animation: four-four 3s infinite 4s alternate ease-out;
+}
+.right .right-container:nth-child(5) .progress {
+    width: 78%;
+    animation: five-five 3s  infinite 5s alternate ease;
+}
+/* anime one */
+@keyframes Myanime-one {
+    from{
+       width:0%; 
+    }
+    to {
+        width: 95%;
+    }
+}
+
+/* animation two */
+@keyframes two-two {
+    from{
+       width: 0%; 
+    }
+    to {
+        width: 90%;
+    }
+}
+/* three */
+@keyframes three-three {
+    from{
+        width: 0%; 
+    }
+    to {
+        width: 88%;
+    }
+}
+/* four */
+@keyframes four-four {
+    from{
+       width:0%; 
+    }
+    to {
+        width: 82%;
+    }
+}
+/* five */
+@keyframes five-five {
+    from{
+       width:0%; 
+    }
+    to {
+        width: 78%;
+    }
+}
+/* media Query */
+@media (max-width: 1024px){
+
+    .Section-container{
+        flex-direction: column-reverse;
+        gap: 4rem;
+    }
+    .left , .right {
+        width: 100%;
+    }
+    .left {
+        padding-right: 0;
+    }  
+    .left p {
+        text-align: center;
+    }
+}
